@@ -1,6 +1,6 @@
 # nezumi0627.github.io — v2
 
-個人ポートフォリオの **v2**。旧サイト(黄金の林檎シネマティック)は [nezumi0627.github.io-old](https://github.com/nezumi0627/nezumi0627.github.io-old) にアーカイブ。
+個人ポートフォリオの **v2**。旧サイトは [nezumi0627.github.io-old](https://github.com/nezumi0627/nezumi0627.github.io-old) にアーカイブ。
 
 ## デザイン
 
