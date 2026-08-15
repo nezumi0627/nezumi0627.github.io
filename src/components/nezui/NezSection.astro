@@ -1,0 +1,17 @@
+---
+import NezSectionHead from "./NezSectionHead.astro";
+
+interface Props {
+  id?: string;
+  title: string;
+  label?: string;
+}
+const { id, title, label } = Astro.props;
+---
+
+<section class="section" id={id} aria-label={title}>
+  <div class="container">
+    <NezSectionHead title={title} label={label} />
+    <slot />
+  </div>
+</section>

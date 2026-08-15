@@ -1,0 +1,51 @@
+---
+import NezSection from "./NezSection.astro";
+import { now, stack } from "../../data/projects";
+---
+
+<NezSection id="about" title="About" label="developer">
+  <div class="about">
+    <div class="about-copy reveal">
+      <p class="about-lede">
+        名前は「ねずみ」。器用な小さな手先で、絡まった紐を解くように、問題を解く。
+      </p>
+      <p>
+        <em>福岡県在住のプログラマー。</em>主に Web 解析、リバースエンジニアリング、
+        AI 関連の研究や調整、iOS 関連のアプリ開発。Windows・iOS・Web(PWA)
+        などの個人アプリ開発をしています。
+      </p>
+      <p>
+        主にバイブコーディング。何より <em>Python</em> をこよなく愛しています。
+        Web が扱いやすい点、配布する際に環境が整えやすい点、そして Python の
+        自由な記述が大好き。
+      </p>
+      <p>
+        プロジェクト名の頭に付く <em>「Nezu」</em> は nezumi から来たブランディング。
+        名前の「ねずみ」は自分自身の人格——2019 年の干支・ねずみ年から使い始め、
+        プログラマーの顔になりました。「0627」は誕生日、自分が始まった日。
+      </p>
+    </div>
+
+    <div class="about-side reveal">
+      <div>
+        <p class="about-label">NOW</p>
+        <ul class="about-now">
+          {now.map((n) => (
+            <li>
+              <span class="dot" aria-hidden="true"></span>
+              {n}
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div>
+        <p class="about-label">TOOLS</p>
+        <div class="tag-list">
+          {stack.map((s) => (
+            <span>{s}</span>
+          ))}
+        </div>
+      </div>
+    </div>
+  </div>
+</NezSection>

@@ -1,162 +1,28 @@
 ---
 import Layout from "../layouts/Layout.astro";
-import "../styles/global.css";
-import { projects, skills } from "../data/projects";
-
-const socials = [
-  { label: "GitHub", href: "https://github.com/nezumi0627" },
-  { label: "X / Twitter", href: "https://x.com/nezumi0627" },
-];
-
-const marqueeWords = ["Build", "Sharp", "Web", "AI", "iOS", "OSS", "2026"];
+import NezHeader from "../components/nezui/NezHeader.astro";
+import NezHero from "../components/nezui/NezHero.astro";
+import NezWorks from "../components/nezui/NezWorks.astro";
+import NezAbout from "../components/nezui/NezAbout.astro";
+import NezServices from "../components/nezui/NezServices.astro";
+import NezBlog from "../components/nezui/NezBlog.astro";
+import NezAds from "../components/nezui/NezAds.astro";
+import NezFooter from "../components/nezui/NezFooter.astro";
 ---
 
 <Layout>
-  <div class="noise" aria-hidden="true"></div>
-
-  <header class="site-header">
-    <div class="container">
-      <a class="brand" href="#top">nezumi<span>0627</span></a>
-      <nav class="nav-links" aria-label="セクション">
-        <a href="#projects">Projects</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
+  <NezHeader />
 
   <main id="top">
-    <!-- hero -->
-    <section class="hero" aria-label="自己紹介">
-      <div class="container">
-        <p class="hero-meta" data-reveal>
-          <span class="bar"></span>
-          // nezumi0627 — PORTFOLIO v2 · 2026
-        </p>
-        <h1 data-reveal>
-          I build<br />
-          <em>sharp</em><br />
-          web things
-        </h1>
-        <p class="hero-sub" data-reveal>
-          Web から iOS、AI ツールまで。1px の精度で、軽く、速く、尖ったものを作る開発者。
-        </p>
-        <div class="hero-cta" data-reveal>
-          <a class="btn btn-primary" href="#projects">View Work</a>
-          <a class="btn" href="#contact">Contact</a>
-        </div>
-      </div>
-      <p class="hero-scroll" aria-hidden="true">Scroll ↓</p>
-    </section>
-
-    <!-- marquee -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        {
-          [0, 1].map((dup) => (
-            <div style="display:contents">
-              {marqueeWords.map((w) => (
-                <span>
-                  {w}
-                  <span class="sep">✦</span>
-                </span>
-              ))}
-            </div>
-          ))
-        }
-      </div>
-    </div>
-
-    <!-- projects -->
-    <section class="section" id="projects" aria-label="プロジェクト">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <h2>Selected<br />Projects</h2>
-          <p class="section-label">{String(projects.length).padStart(2, "0")} / works</p>
-        </div>
-        <div class="bento">
-          {
-            projects.map((p, i) => (
-              <a
-                class={`card ${p.span}`}
-                href={p.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-reveal
-              >
-                <div>
-                  <div class="card-top">
-                    <span class="idx">{String(i + 1).padStart(2, "0")}</span>
-                    <span class="arrow" aria-hidden="true">↗</span>
-                  </div>
-                  <h3>{p.name}</h3>
-                  <p>{p.description}</p>
-                </div>
-                <div class="card-bottom">
-                  <span class="lang">{p.lang}</span>
-                  <span>{p.name.split("-")[0]}</span>
-                </div>
-              </a>
-            ))
-          }
-        </div>
-      </div>
-    </section>
-
-    <!-- about -->
-    <section class="section" id="about" aria-label="プロフィール">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <h2>About</h2>
-          <p class="section-label">profile</p>
-        </div>
-        <div class="about-grid">
-          <div data-reveal>
-            <p>
-              <strong>nezumi0627</strong> — 軽快で尖ったものを信条に、Web・モバイル・AI
-              ツールを横断して作る開発者。
-            </p>
-            <p>
-              フロントエンドの設計から PWA、iOS アプリ、AI 連携ツールまで。
-              「サクサク動く」「読めるコード」を最優先に、実験的な OSS を GitHub で公開している。
-            </p>
-            <p>
-              このサイトは Astro で作られたポートフォリオ <strong>v2</strong>。
-              Tactile Brutalism な見た目と、初期 JavaScript ゼロの実装。
-            </p>
-          </div>
-          <ul class="tag-list" data-reveal aria-label="スキル">
-            {skills.map((s) => <li>{s}</li>)}
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- footer / contact -->
-    <footer class="site-footer" id="contact">
-      <div class="container">
-        <div class="cta" data-reveal>
-          <h2>
-            Let's build<br />
-            something <span>sharp</span>.
-          </h2>
-          <div class="hero-cta">
-            {
-              socials.map((s) => (
-                <a class="btn" href={s.href} target="_blank" rel="noopener noreferrer">
-                  {s.label} ↗
-                </a>
-              ))
-            }
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <p>© 2026 nezumi0627</p>
-          <p>v2 · Built with Astro · Sharp by default</p>
-        </div>
-      </div>
-    </footer>
+    <NezHero />
+    <NezWorks />
+    <NezAbout />
+    <NezServices />
+    <NezBlog />
+    <NezAds />
   </main>
+
+  <NezFooter />
 
   <script>
     import "../scripts/reveal";

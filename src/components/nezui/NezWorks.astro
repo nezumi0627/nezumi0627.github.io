@@ -1,0 +1,13 @@
+---
+import NezSection from "./NezSection.astro";
+import NezWorkItem from "./NezWorkItem.astro";
+import { projects } from "../../data/projects";
+---
+
+<NezSection id="works" title="Works" label={`${projects.length} projects`}>
+  <ul class="work-list">
+    {projects.map((p, i) => (
+      <NezWorkItem project={p} index={i} />
+    ))}
+  </ul>
+</NezSection>

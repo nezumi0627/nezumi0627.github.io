@@ -1,0 +1,16 @@
+---
+import NezSection from "./NezSection.astro";
+import { posts } from "../../data/projects";
+---
+
+<NezSection id="blog" title="Blog" label="note — ねずみにうむ">
+  <div class="card-grid">
+    {posts.map((post) => (
+      <a class="post-card reveal" href={post.href} target="_blank" rel="noopener noreferrer">
+        <span class="card-label">{post.date}</span>
+        <h3>{post.title}</h3>
+        <span class="card-link">note で読む →</span>
+      </a>
+    ))}
+  </div>
+</NezSection>

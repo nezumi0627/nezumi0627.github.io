@@ -1,0 +1,27 @@
+---
+const story = [
+  { en: "2008 — the year it began.", jp: "2008 それが始まった年。" },
+  { en: "2019 — the year a tail grew in. Name: nezumi.", jp: "2019 尻尾が生えた年。名は nezumi。" },
+  { en: "0627 — the day I was born.", jp: "0627 私が生まれた日。" },
+];
+---
+
+<section class="hero" aria-label="自己紹介">
+  <div class="container">
+    <p class="hero-eyebrow reveal">PORTFOLIO — V2 · 2026</p>
+    <h1 class="hero-title reveal">
+      nezumi. Born 0627.
+      <br />
+      That's the story.
+    </h1>
+    <p class="hero-sub reveal">I'm a Junior Programer.</p>
+    <div class="hero-story reveal">
+      {story.map((s) => (
+        <p class="story-line">
+          <span class="story-en">{s.en}</span>
+          <span class="story-jp">{s.jp}</span>
+        </p>
+      ))}
+    </div>
+  </div>
+</section>

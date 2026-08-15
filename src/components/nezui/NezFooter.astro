@@ -1,0 +1,21 @@
+---
+import { socials } from "../../data/projects";
+---
+
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <p class="footer-cta reveal">一緒に何を作りましょうか。</p>
+    <p class="footer-note reveal">気軽に連絡ください。下から連絡できます。</p>
+    <div class="footer-links reveal">
+      {socials.map((s) => (
+        <a href={s.href} target="_blank" rel="noopener noreferrer">
+          {s.label}
+        </a>
+      ))}
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 nezumi0627</p>
+      <p>v2 · Built with Astro · 小さな道具、鋭い切れ味。</p>
+    </div>
+  </div>
+</footer>

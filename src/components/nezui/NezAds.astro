@@ -1,0 +1,21 @@
+---
+import NezSection from "./NezSection.astro";
+
+// adring.net 相互広告ウィジェット
+// https://adring.net でサイトを登録すると発行される「掲載コード」の
+// data-site-id の値を、下の ADRING_SITE_ID に置き換えてください。
+const ADRING_SITE_ID = "YOUR_ADRING_SITE_ID_HERE";
+---
+
+<NezSection id="ads" title="Sponsored" label="adring 相互広告">
+  <div class="adring-slot">
+    <p class="adring-note">AD · 相互広告</p>
+    <script
+      async
+      src="https://ar-cdn.net/widget/v1.js"
+      data-site-id={ADRING_SITE_ID}
+      data-variant="card"
+      data-adring-theme="auto"
+    ></script>
+  </div>
+</NezSection>

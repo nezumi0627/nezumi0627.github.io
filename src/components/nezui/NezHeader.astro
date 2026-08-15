@@ -1,0 +1,19 @@
+---
+const sections = [
+  { id: "works", label: "Works" },
+  { id: "about", label: "About" },
+  { id: "blog", label: "Blog" },
+  { id: "contact", label: "Contact" },
+];
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top">nezumi0627</a>
+    <nav class="nav-links" aria-label="セクション">
+      {sections.map((s) => (
+        <a href={`#${s.id}`}>{s.label}</a>
+      ))}
+    </nav>
+  </div>
+</header>
