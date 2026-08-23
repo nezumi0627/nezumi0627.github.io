@@ -1,0 +1,36 @@
+---
+import { projects } from "../../data/projects";
+const vyline = projects.find((p) => p.name === "Vyline");
+---
+
+<section class="section section--featured" id="vyline" aria-label="Vyline special">
+  <div class="container">
+    <div class="featured reveal">
+      <p class="featured-label">SPECIAL · 現在主力で開発中</p>
+      <h2 class="featured-title">Vyline</h2>
+      <p class="featured-copy">
+        自前の LINE プロトコルスタックから作る、LINE Desktop
+        のサードパーティクライアント。Thrift RPC・E2EE 復号／送信を
+        TypeScript で一から実装し、テーマとプラグインで自由に拡張できる。
+      </p>
+
+      <ul class="featured-points">
+        <li><span>E2EE</span>鍵管理から復号・送信までフル実装</li>
+        <li><span>Protocol</span>Thrift RPC スタックを自前構築</li>
+        <li><span>Desktop</span>実機解析に基づく高忠実度な再現</li>
+        <li><span>Media</span>画像・動画・スタンプの送受信対応</li>
+        <li><span>Theme</span>CSS 変数による完全テーマ化</li>
+        <li><span>Plugin</span>ES Modules で動的ロード可能</li>
+      </ul>
+
+      <div class="featured-links">
+        <a href={vyline?.href} target="_blank" rel="noopener noreferrer">
+          GitHub で見る <span aria-hidden="true">→</span>
+        </a>
+        <a href="https://github.com/nezumi0627/Vyline-Search" target="_blank" rel="noopener noreferrer">
+          解析ツールキット Vyline-Search <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

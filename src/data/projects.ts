@@ -24,10 +24,10 @@ export const projects: Project[] = [
   },
   {
     name: "Vyline",
-    type: "App",
-    lang: "Private",
-    description: "現在開発中の LINE Desktop の代替品。",
-    private: true,
+    type: "Client",
+    lang: "TypeScript",
+    description: "自前プロトコルスタックで作る LINE Desktop の代替クライアント。",
+    href: "https://github.com/nezumi0627/Vyline",
   },
   {
     name: "Vyline-Search",
