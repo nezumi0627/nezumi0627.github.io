@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>ページが見つかりません</title>
+<script>
+(function () {
+  if (location.pathname === "/vyline" || location.pathname.indexOf("/vyline/") === 0) {
+    var base = "https://vyline-dev.github.io/vyline";
+    var rest = location.pathname.replace(/^\/vyline\/?/, "");
+    var target = base + (rest ? "/" + rest : "/") + location.search + location.hash;
+    location.replace(target);
+  }
+})();
+</script>
+</head>
+<body>
+<p>お探しのページは見つかりませんでした。</p>
+<p>Vyline のドキュメントをお探しの場合は、<a href="https://vyline-dev.github.io/vyline/">新しいサイトへ移動します</a>。</p>
+<p><a href="https://nezumi0627.github.io/">トップへ戻る</a></p>
+</body>
+</html>
